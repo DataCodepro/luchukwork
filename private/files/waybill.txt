@@ -1,0 +1,7 @@
+Customer Name: Madam Benny
+Driver Name: Mr. Nonso/Mr. Obinna
+Waybill Number: WB-23243242324
+Full: 300
+Neck: 5
+Gizzard: 5
+Head & Feet: 20

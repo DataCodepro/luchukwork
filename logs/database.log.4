@@ -1,0 +1,1351 @@
+2025-10-11 10:28:01,794 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula` MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0
+2025-10-16 09:51:05,507 WARNING database DDL Query made to DB:
+alter table `tabNutrients Section` add column if not exists parent varchar(140)
+2025-10-16 09:51:05,509 WARNING database DDL Query made to DB:
+alter table `tabNutrients Section` add column if not exists parenttype varchar(140)
+2025-10-16 09:51:05,509 WARNING database DDL Query made to DB:
+alter table `tabNutrients Section` add column if not exists parentfield varchar(140)
+2025-10-16 09:51:05,607 WARNING database DDL Query made to DB:
+ALTER TABLE `tabNutrients Section` MODIFY `energy_protein_ratio` decimal(21,9) not null default 0, MODIFY `lysine` decimal(21,9) not null default 0, MODIFY `metabolisable_energy` decimal(21,9) not null default 0, MODIFY `fibre` decimal(21,9) not null default 0, MODIFY `calcium` decimal(21,9) not null default 0, MODIFY `crude_protein` decimal(21,9) not null default 0, MODIFY `chlorine` decimal(21,9) not null default 0, MODIFY `oil` decimal(21,9) not null default 0, MODIFY `phosphorus` decimal(21,9) not null default 0, MODIFY `sodium` decimal(21,9) not null default 0, MODIFY `methionine` decimal(21,9) not null default 0
+2025-10-16 12:06:08,735 WARNING database DDL Query made to DB:
+create table `tabFeed Formula Simple` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-16 14:25:15,596 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` ADD COLUMN `ingredient` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `rate` decimal(21,9) not null default 0, ADD COLUMN `amount` decimal(21,9) not null default 0, ADD COLUMN `ingredients_list` text, ADD COLUMN `total_quantity` decimal(21,9) not null default 0, ADD COLUMN `cost_per_kg` decimal(21,9) not null default 0, ADD COLUMN `cost_per_bag` decimal(21,9) not null default 0
+2025-10-16 14:43:22,078 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` ADD COLUMN `formula_type` varchar(140), ADD COLUMN `proposed_production_date` date, ADD COLUMN `reported_by` varchar(140), ADD COLUMN `formula_code` varchar(140), ADD COLUMN `description` text
+2025-10-16 14:43:22,085 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `rate` decimal(21,9) not null default 0, MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0
+2025-10-16 14:58:54,561 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0
+2025-10-16 17:39:47,444 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` ADD COLUMN `nutrient_data` text
+2025-10-16 17:39:47,451 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0
+2025-10-16 17:39:59,857 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0
+2025-10-16 18:18:58,521 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0
+2025-10-17 10:15:23,152 WARNING database DDL Query made to DB:
+create table `tabProduction Order` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-17 10:27:23,495 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` ADD COLUMN `production_id` varchar(140), ADD COLUMN `formula_code` varchar(140), ADD COLUMN `formulatype` varchar(140), ADD COLUMN `planned_quantity` decimal(21,9) not null default 0, ADD COLUMN `date` date, ADD COLUMN `target_warehouse` varchar(140), ADD COLUMN `actual_output` decimal(21,9) not null default 0, ADD COLUMN `reported_by` varchar(140)
+2025-10-17 10:34:35,929 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-17 10:46:14,051 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS formula_code (`formula_code`)
+2025-10-17 13:10:00,181 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0
+2025-10-17 13:11:07,174 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-17 13:12:23,777 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` ADD COLUMN `ingredients` varchar(140)
+2025-10-17 13:12:23,786 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-17 13:14:07,090 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0
+2025-10-17 13:21:45,302 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-17 13:35:33,060 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-18 14:46:36,808 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `cost_per_bag` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-18 15:05:59,057 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2025-10-18 15:05:59,058 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2025-10-18 15:05:59,059 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2025-10-18 15:05:59,122 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` MODIFY `amount` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-18 15:12:02,570 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Simple` MODIFY `total_quantity` decimal(21,9) not null default 0, MODIFY `cost_per_kg` decimal(21,9) not null default 0, MODIFY `cost_per_bag` decimal(21,9) not null default 0
+2025-10-18 15:27:25,939 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2025-10-18 15:27:25,939 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2025-10-18 15:27:25,940 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2025-10-18 15:27:25,997 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `rate` decimal(21,9) not null default 0
+2025-10-18 16:06:57,315 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-18 16:11:40,020 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0
+2025-10-18 16:50:07,548 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` ADD COLUMN `raw_material_wh` varchar(140)
+2025-10-18 16:50:07,567 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Order` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS production_id (`production_id`)
+2025-10-19 11:23:39,331 WARNING database DDL Query made to DB:
+create table `tabMaterial Request Feed Mill` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-19 11:26:03,435 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Request Feed Mill` ADD COLUMN `formula_code` varchar(140), ADD COLUMN `request_date` date, ADD COLUMN `status` varchar(140)
+2025-10-19 11:26:24,807 WARNING database DDL Query made to DB:
+create table `tabRequested Ingredients` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-19 11:28:46,312 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parent varchar(140)
+2025-10-19 11:28:46,313 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parenttype varchar(140)
+2025-10-19 11:28:46,313 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parentfield varchar(140)
+2025-10-19 11:28:46,385 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequested Ingredients` ADD COLUMN `ingredient` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `uom` varchar(140)
+2025-10-19 11:32:07,016 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parent varchar(140)
+2025-10-19 11:32:07,017 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parenttype varchar(140)
+2025-10-19 11:32:07,017 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parentfield varchar(140)
+2025-10-19 11:32:07,078 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequested Ingredients` ADD COLUMN `available_quantity` decimal(21,9) not null default 0
+2025-10-19 11:32:07,086 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequested Ingredients` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-19 11:38:11,480 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parent varchar(140)
+2025-10-19 11:38:11,480 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parenttype varchar(140)
+2025-10-19 11:38:11,481 WARNING database DDL Query made to DB:
+alter table `tabRequested Ingredients` add column if not exists parentfield varchar(140)
+2025-10-19 11:38:11,542 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequested Ingredients` MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `available_quantity` decimal(21,9) not null default 0
+2025-10-19 14:55:55,102 WARNING database DDL Query made to DB:
+create table `tabFeed Transfer to Finished Goods` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-19 15:00:08,725 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Transfer to Finished Goods` ADD COLUMN `formula_code` varchar(140), ADD COLUMN `formula_type` varchar(140), ADD COLUMN `transfer_date` date, ADD COLUMN `total_quantity` decimal(21,9) not null default 0, ADD COLUMN `uom` varchar(140)
+2025-10-19 15:09:15,757 WARNING database DDL Query made to DB:
+create table `tabFinished Items` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-19 15:14:20,592 WARNING database DDL Query made to DB:
+alter table `tabFinished Items` add column if not exists parent varchar(140)
+2025-10-19 15:14:20,593 WARNING database DDL Query made to DB:
+alter table `tabFinished Items` add column if not exists parenttype varchar(140)
+2025-10-19 15:14:20,594 WARNING database DDL Query made to DB:
+alter table `tabFinished Items` add column if not exists parentfield varchar(140)
+2025-10-19 15:14:20,648 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFinished Items` ADD COLUMN `type` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `uom` varchar(140)
+2025-10-19 15:23:00,963 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Transfer to Finished Goods` ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `finished_wh` varchar(140)
+2025-10-19 15:25:36,328 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Transfer to Finished Goods` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-19 16:52:15,979 WARNING database DDL Query made to DB:
+RENAME TABLE `tabFeed Formula Simple` TO `tabBILL OF QUANTITY`
+2025-10-19 16:59:03,278 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBILL OF QUANTITY` MODIFY `total_quantity` decimal(21,9) not null default 0
+2025-10-23 09:48:40,335 WARNING database DDL Query made to DB:
+create table `tabFeed Type Creation` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-23 09:59:32,843 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Type Creation` ADD COLUMN `feed_type_name` varchar(140), ADD COLUMN `feed_category` varchar(140), ADD COLUMN `description` text, ADD COLUMN `uom` varchar(140)
+2025-10-23 10:08:07,408 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2025-10-23 10:08:07,409 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2025-10-23 10:08:07,409 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2025-10-23 10:08:07,471 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-23 10:14:10,025 WARNING database DDL Query made to DB:
+RENAME TABLE `tabProduction Order` TO `tabProduction Output`
+2025-10-23 10:24:49,270 WARNING database DDL Query made to DB:
+alter table `tabFeed Plan Detail` add column if not exists parent varchar(140)
+2025-10-23 10:24:49,270 WARNING database DDL Query made to DB:
+alter table `tabFeed Plan Detail` add column if not exists parenttype varchar(140)
+2025-10-23 10:24:49,271 WARNING database DDL Query made to DB:
+alter table `tabFeed Plan Detail` add column if not exists parentfield varchar(140)
+2025-10-23 10:24:49,331 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Plan Detail` MODIFY `quantity_bags` decimal(21,9) not null default 0
+2025-10-23 10:28:51,460 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0
+2025-10-23 10:36:41,418 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` ADD COLUMN `remaining_quantity` decimal(21,9) not null default 0
+2025-10-23 10:36:41,431 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0
+2025-10-23 10:38:24,845 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `remaining_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-23 10:58:48,585 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` ADD COLUMN `formula_type` varchar(140)
+2025-10-23 10:58:48,591 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `remaining_quantity` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2025-10-23 11:13:10,201 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `remaining_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0
+2025-10-23 18:21:16,534 WARNING database DDL Query made to DB:
+create table `tabNew ingridient` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-23 18:27:25,246 WARNING database DDL Query made to DB:
+alter table `tabNew ingridient` add column if not exists parent varchar(140)
+2025-10-23 18:27:25,247 WARNING database DDL Query made to DB:
+alter table `tabNew ingridient` add column if not exists parenttype varchar(140)
+2025-10-23 18:27:25,247 WARNING database DDL Query made to DB:
+alter table `tabNew ingridient` add column if not exists parentfield varchar(140)
+2025-10-23 18:27:25,300 WARNING database DDL Query made to DB:
+ALTER TABLE `tabNew ingridient` ADD COLUMN `ingridient_new` varchar(140), ADD COLUMN `uom` varchar(140)
+2025-10-23 18:34:59,764 WARNING database DDL Query made to DB:
+alter table `tabNew ingridient` add column if not exists parent varchar(140)
+2025-10-23 18:34:59,765 WARNING database DDL Query made to DB:
+alter table `tabNew ingridient` add column if not exists parenttype varchar(140)
+2025-10-23 18:34:59,765 WARNING database DDL Query made to DB:
+alter table `tabNew ingridient` add column if not exists parentfield varchar(140)
+2025-10-23 18:44:20,645 WARNING database DDL Query made to DB:
+create table `tabFeed Allocation` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-23 18:48:23,501 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation` ADD COLUMN `allocation_id` varchar(140), ADD COLUMN `date` date, ADD COLUMN `house` varchar(140), ADD COLUMN `pen` varchar(140)
+2025-10-23 18:49:29,214 WARNING database DDL Query made to DB:
+create table `tabFeed Allocation Table` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-23 18:54:05,428 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2025-10-23 18:54:05,429 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2025-10-23 18:54:05,430 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2025-10-23 18:54:05,498 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` ADD COLUMN `feed_type` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0
+2025-10-23 19:16:16,021 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation` ADD COLUMN `reported_by` varchar(140)
+2025-10-23 19:33:26,066 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation` ADD COLUMN `assigned_pen_attendant` varchar(140)
+2025-10-23 19:33:57,685 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2025-10-23 19:33:57,685 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2025-10-23 19:33:57,685 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2025-10-23 19:33:57,742 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` ADD COLUMN `accepted` varchar(140)
+2025-10-23 19:33:57,749 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-23 19:34:10,906 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2025-10-23 19:34:10,906 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2025-10-23 19:34:10,907 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2025-10-23 19:34:10,965 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-23 19:37:25,197 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2025-10-23 19:37:25,198 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2025-10-23 19:37:25,198 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2025-10-23 19:37:25,249 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-24 04:32:39,887 WARNING database DDL Query made to DB:
+create table `tabFeed Purchase` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-24 04:54:49,918 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Purchase` ADD COLUMN `purchase_invoice_number` varchar(140) unique, ADD COLUMN `supplier_name` varchar(140), ADD COLUMN `feed_type` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `storagewarehouse` varchar(140)
+2025-10-24 04:54:49,919 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Purchase` ADD UNIQUE INDEX IF NOT EXISTS purchase_invoice_number (`purchase_invoice_number`)
+2025-10-24 05:03:14,125 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Purchase` ADD COLUMN `purchase_date` date, ADD COLUMN `storage_warehouse` varchar(140), ADD COLUMN `reported_by` varchar(140)
+2025-10-24 05:03:14,137 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Purchase` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-24 05:03:14,153 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Purchase` DROP INDEX `purchase_invoice_number`
+2025-10-24 05:07:08,354 WARNING database DDL Query made to DB:
+create table `tabMaterial Purchase Request` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-24 05:21:55,285 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Purchase Request` ADD COLUMN `request_id` varchar(140), ADD COLUMN `request_date` date, ADD COLUMN `requested_by` varchar(140)
+2025-10-24 05:22:39,545 WARNING database DDL Query made to DB:
+create table `tabRequest Table` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-24 05:25:18,812 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2025-10-24 05:25:18,813 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2025-10-24 05:25:18,813 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2025-10-24 05:25:18,876 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` ADD COLUMN `item_name` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `item_status` varchar(140)
+2025-10-24 05:26:20,117 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2025-10-24 05:26:20,118 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2025-10-24 05:26:20,119 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2025-10-24 05:26:20,196 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-25 07:17:14,382 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Type Creation` ADD COLUMN `warehouse` varchar(140)
+2025-10-25 07:24:16,269 WARNING database DDL Query made to DB:
+alter table `tabFeed Plan Detail` add column if not exists parent varchar(140)
+2025-10-25 07:24:16,270 WARNING database DDL Query made to DB:
+alter table `tabFeed Plan Detail` add column if not exists parenttype varchar(140)
+2025-10-25 07:24:16,271 WARNING database DDL Query made to DB:
+alter table `tabFeed Plan Detail` add column if not exists parentfield varchar(140)
+2025-10-25 07:24:16,336 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Plan Detail` MODIFY `quantity_bags` int(11) not null default 0
+2025-10-25 07:54:01,219 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `remaining_quantity` decimal(21,9) not null default 0
+2025-10-25 08:03:13,941 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2025-10-25 08:03:13,941 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2025-10-25 08:03:13,942 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2025-10-25 08:03:14,025 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` MODIFY `quantity` int(11) not null default 0
+2025-10-27 20:55:24,459 WARNING database DDL Query made to DB:
+create table `tabFeed Formula Profile` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-27 20:57:29,785 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Profile` ADD COLUMN `profile_name` varchar(140), ADD COLUMN `description` text
+2025-10-27 21:04:15,996 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2025-10-27 21:04:15,997 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2025-10-27 21:04:15,997 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2025-10-27 21:04:16,079 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` ADD COLUMN `feed1` decimal(21,9) not null default 0, ADD COLUMN `feed2` decimal(21,9) not null default 0, ADD COLUMN `feed3` decimal(21,9) not null default 0, ADD COLUMN `feed4` decimal(21,9) not null default 0, ADD COLUMN `feed5` decimal(21,9) not null default 0, ADD COLUMN `feed6` decimal(21,9) not null default 0, ADD COLUMN `feed7` decimal(21,9) not null default 0, ADD COLUMN `feed8` decimal(21,9) not null default 0
+2025-10-27 21:07:40,689 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2025-10-27 21:07:40,690 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2025-10-27 21:07:40,690 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2025-10-27 21:07:40,746 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` MODIFY `feed7` decimal(21,9) not null default 0, MODIFY `feed3` decimal(21,9) not null default 0, MODIFY `feed5` decimal(21,9) not null default 0, MODIFY `feed2` decimal(21,9) not null default 0, MODIFY `feed8` decimal(21,9) not null default 0, MODIFY `feed4` decimal(21,9) not null default 0, MODIFY `feed1` decimal(21,9) not null default 0, MODIFY `feed6` decimal(21,9) not null default 0
+2025-10-27 21:32:57,476 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Production Plan` ADD COLUMN `productionplanid` varchar(140)
+2025-10-27 21:36:38,377 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Production Plan` ADD COLUMN `production_plan_id` varchar(140) unique
+2025-10-27 21:36:38,378 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Production Plan` ADD UNIQUE INDEX IF NOT EXISTS production_plan_id (`production_plan_id`)
+2025-10-27 22:05:11,837 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBILL OF QUANTITY` ADD COLUMN `production_plan` varchar(140), ADD COLUMN `feed_type` varchar(140), ADD COLUMN `month` varchar(140)
+2025-10-28 00:30:33,741 WARNING database DDL Query made to DB:
+create table `tabboq_ingredients` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-28 00:35:22,091 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parent varchar(140)
+2025-10-28 00:35:22,092 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parenttype varchar(140)
+2025-10-28 00:35:22,092 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parentfield varchar(140)
+2025-10-28 00:35:22,160 WARNING database DDL Query made to DB:
+ALTER TABLE `tabboq_ingredients` ADD COLUMN `ingredient` varchar(140), ADD COLUMN `feed_type` varchar(140), ADD COLUMN `grams_per_kg` decimal(21,9) not null default 0, ADD COLUMN `total_grams` decimal(21,9) not null default 0, ADD COLUMN `total_ton` decimal(21,9) not null default 0
+2025-10-28 00:53:26,208 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parent varchar(140)
+2025-10-28 00:53:26,208 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parenttype varchar(140)
+2025-10-28 00:53:26,208 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parentfield varchar(140)
+2025-10-28 00:53:26,272 WARNING database DDL Query made to DB:
+ALTER TABLE `tabboq_ingredients` ADD COLUMN `total_kg` decimal(21,9) not null default 0
+2025-10-28 00:53:26,278 WARNING database DDL Query made to DB:
+ALTER TABLE `tabboq_ingredients` MODIFY `grams_per_kg` decimal(21,9) not null default 0, MODIFY `total_grams` decimal(21,9) not null default 0, MODIFY `total_ton` decimal(21,9) not null default 0
+2025-10-28 06:21:00,823 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parent varchar(140)
+2025-10-28 06:21:00,824 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parenttype varchar(140)
+2025-10-28 06:21:00,825 WARNING database DDL Query made to DB:
+alter table `tabboq_ingredients` add column if not exists parentfield varchar(140)
+2025-10-28 06:21:00,906 WARNING database DDL Query made to DB:
+ALTER TABLE `tabboq_ingredients` MODIFY `total_ton` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `grams_per_kg` decimal(21,9) not null default 0, MODIFY `total_grams` decimal(21,9) not null default 0
+2025-10-28 06:32:27,310 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBILL OF QUANTITY` ADD COLUMN `quantity_bags` int(11) not null default 0
+2025-10-28 06:48:51,073 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2025-10-28 06:48:51,073 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2025-10-28 06:48:51,074 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2025-10-28 06:48:51,134 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` ADD COLUMN `starter_feed` decimal(21,9) not null default 0, ADD COLUMN `grower_feed` decimal(21,9) not null default 0, ADD COLUMN `pre_layer_feed` decimal(21,9) not null default 0, ADD COLUMN `layers_feed` decimal(21,9) not null default 0, ADD COLUMN `breeder_starter_feed` decimal(21,9) not null default 0, ADD COLUMN `breeders_growers_feed` decimal(21,9) not null default 0, ADD COLUMN `breeder_1_layers_female` decimal(21,9) not null default 0, ADD COLUMN `breeder_2_layers_female` decimal(21,9) not null default 0
+2025-10-28 08:12:41,397 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2025-10-28 08:12:41,398 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2025-10-28 08:12:41,399 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2025-10-28 08:12:41,456 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` ADD COLUMN `avaliablequantity` decimal(21,9) not null default 0
+2025-10-28 08:12:41,463 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-28 08:15:26,976 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2025-10-28 08:15:26,976 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2025-10-28 08:15:26,977 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2025-10-28 08:15:27,032 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` MODIFY `avaliablequantity` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-28 14:22:36,529 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2025-10-28 14:22:36,529 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2025-10-28 14:22:36,530 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2025-10-28 14:22:36,596 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` ADD COLUMN `item_name_manual` varchar(140)
+2025-10-28 14:22:36,604 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `avaliablequantity` decimal(21,9) not null default 0
+2025-10-28 14:26:27,700 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2025-10-28 14:26:27,700 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2025-10-28 14:26:27,701 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2025-10-28 14:26:27,755 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` MODIFY `avaliablequantity` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2025-10-28 14:49:54,370 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBILL OF QUANTITY` ADD COLUMN `total_grams_per_kg` decimal(21,9) not null default 0, ADD COLUMN `total_grams_all_bags` decimal(21,9) not null default 0, ADD COLUMN `total_kg_all_bags` decimal(21,9) not null default 0, ADD COLUMN `total_ton_all_bags` decimal(21,9) not null default 0
+2025-10-29 18:18:46,193 WARNING database DDL Query made to DB:
+create table `tabBill of Quantity Item` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-10-29 18:22:12,998 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parent varchar(140)
+2025-10-29 18:22:12,999 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parenttype varchar(140)
+2025-10-29 18:22:12,999 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parentfield varchar(140)
+2025-10-29 18:22:13,087 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBill of Quantity Item` ADD COLUMN `feed_type` varchar(140), ADD COLUMN `ingredient` varchar(140), ADD COLUMN `formula_per_kg` decimal(21,9) not null default 0, ADD COLUMN `bags` int(11) not null default 0, ADD COLUMN `quantity_kg` decimal(21,9) not null default 0, ADD COLUMN `quantity_ton` decimal(21,9) not null default 0
+2025-10-29 18:23:18,258 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parent varchar(140)
+2025-10-29 18:23:18,259 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parenttype varchar(140)
+2025-10-29 18:23:18,260 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parentfield varchar(140)
+2025-10-29 18:23:18,322 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBill of Quantity Item` MODIFY `formula_per_kg` decimal(21,9) not null default 0, MODIFY `quantity_ton` decimal(21,9) not null default 0, MODIFY `quantity_kg` decimal(21,9) not null default 0
+2025-10-29 18:24:03,474 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parent varchar(140)
+2025-10-29 18:24:03,475 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parenttype varchar(140)
+2025-10-29 18:24:03,476 WARNING database DDL Query made to DB:
+alter table `tabBill of Quantity Item` add column if not exists parentfield varchar(140)
+2025-10-29 18:24:03,559 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBill of Quantity Item` MODIFY `quantity_ton` decimal(21,9) not null default 0, MODIFY `quantity_kg` decimal(21,9) not null default 0, MODIFY `formula_per_kg` decimal(21,9) not null default 0
+2025-10-29 18:53:33,281 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBILL OF QUANTITY` ADD COLUMN `kilogram` varchar(140)
+2025-10-29 18:54:43,812 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBILL OF QUANTITY` ADD COLUMN `unit` varchar(140)
+2025-11-04 08:25:37,562 WARNING database DDL Query made to DB:
+RENAME TABLE `tabMortality and Sales` TO `tabPopulation Tracking`
+2025-11-04 08:35:53,978 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD UNIQUE INDEX IF NOT EXISTS batch_creation_and_tracking (`batch_creation_and_tracking`)
+2025-11-04 08:39:40,131 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS batch_id (`batch_id`)
+2025-11-04 08:40:49,328 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` ADD UNIQUE INDEX IF NOT EXISTS batch_id (`batch_id`)
+2025-11-04 08:42:45,870 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140), ADD UNIQUE INDEX IF NOT EXISTS batch_id (`batch_id`)
+2025-11-04 12:45:11,429 WARNING database DDL Query made to DB:
+create table `tabdrug table` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-04 12:53:58,647 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parent varchar(140)
+2025-11-04 12:53:58,647 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parenttype varchar(140)
+2025-11-04 12:53:58,648 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parentfield varchar(140)
+2025-11-04 12:53:58,709 WARNING database DDL Query made to DB:
+ALTER TABLE `tabdrug table` ADD COLUMN `age_in_weeks` int(11) not null default 0, ADD COLUMN `age_in_days` int(11) not null default 0, ADD COLUMN `vaccine_name` varchar(140), ADD COLUMN `vaccine_route` varchar(140), ADD COLUMN `drug_name` varchar(140), ADD COLUMN `schedule_date` date, ADD COLUMN `given_date` date, ADD COLUMN `status` varchar(140)
+2025-11-04 12:59:03,964 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` ADD COLUMN `schedule_month` varchar(140)
+2025-11-04 13:00:00,624 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parent varchar(140)
+2025-11-04 13:00:00,625 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parenttype varchar(140)
+2025-11-04 13:00:00,625 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parentfield varchar(140)
+2025-11-07 11:23:13,691 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking` ADD COLUMN `total_stocking_population` int(11) not null default 0
+2025-11-07 11:49:37,413 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0
+2025-11-07 11:50:29,250 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0
+2025-11-07 13:25:07,297 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `reported_by` varchar(140), MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0
+2025-11-07 13:32:28,929 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD COLUMN `batch_id` varchar(140) unique
+2025-11-07 13:32:28,930 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD UNIQUE INDEX IF NOT EXISTS batch_id (`batch_id`)
+2025-11-07 14:24:14,903 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD COLUMN `entry_id` varchar(140) unique
+2025-11-07 14:24:14,904 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-07 14:41:43,885 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2025-11-07 15:32:18,909 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` DROP INDEX `batch_id`
+2025-11-07 15:46:47,927 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140)
+2025-11-07 15:50:57,911 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` ADD COLUMN `entry_id` varchar(140) unique
+2025-11-07 15:50:57,916 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-07 15:50:57,922 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` DROP INDEX `batch_id`
+2025-11-09 13:27:26,796 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` ADD COLUMN `entry_id` varchar(140) unique
+2025-11-09 13:27:26,817 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140), ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-09 13:50:11,830 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2025-11-10 07:31:08,827 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD COLUMN `opening_stock` int(11) not null default 0, ADD COLUMN `closing_stock` int(11) not null default 0
+2025-11-10 10:12:07,512 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2025-11-10 10:12:07,519 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` DROP INDEX `batch_id`
+2025-11-11 08:57:40,141 WARNING database DDL Query made to DB:
+create table `tabReason Table` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-11 08:59:10,186 WARNING database DDL Query made to DB:
+alter table `tabReason Table` add column if not exists parent varchar(140)
+2025-11-11 08:59:10,187 WARNING database DDL Query made to DB:
+alter table `tabReason Table` add column if not exists parenttype varchar(140)
+2025-11-11 08:59:10,187 WARNING database DDL Query made to DB:
+alter table `tabReason Table` add column if not exists parentfield varchar(140)
+2025-11-11 08:59:10,238 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReason Table` ADD COLUMN `number` int(11) not null default 0, ADD COLUMN `reason` varchar(140)
+2025-11-14 09:19:45,809 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140)
+2025-11-14 09:32:26,534 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140)
+2025-11-14 12:24:18,585 WARNING database DDL Query made to DB:
+create table `tabBatch Creation and Tracking Brooding` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`batch_id` varchar(140) unique,
+`location` varchar(140),
+`pen` varchar(140),
+`class` varchar(140),
+`stocking_date` date,
+`male_population` int(11) not null default 0,
+`female_population` int(11) not null default 0,
+`total_stocking_population` int(11) not null default 0,
+`current_total_population` int(11) not null default 0,
+`age_in_days` int(11) not null default 0,
+`age_in_weeks` int(11) not null default 0,
+`assigned_pen_attendant` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-14 12:25:17,685 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140) default 'BR'
+2025-11-14 14:24:49,762 WARNING database DDL Query made to DB:
+create table `tabPopulation Tracking  BRBL` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`entry_id` varchar(140) unique,
+`batch_id` varchar(140),
+`pen` varchar(140),
+`location` varchar(140),
+`class` varchar(140),
+`date` date,
+`current_population` int(11) not null default 0,
+`numbers_of_male` int(11) not null default 0,
+`numbers_of_female` int(11) not null default 0,
+`numbers_of_male_s` int(11) not null default 0,
+`numbers_of_female_s` int(11) not null default 0,
+`transfer_to_sick_bay` int(11) not null default 0,
+`recovered_birds` int(11) not null default 0,
+`reported_by` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-14 15:25:21,397 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2025-11-14 15:28:33,051 WARNING database DDL Query made to DB:
+create table `tabFeeding BRBL` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`entry_id` varchar(140) unique,
+`batch_id` varchar(140),
+`pen` varchar(140),
+`class` varchar(140),
+`location` varchar(140),
+`feeding_date` date,
+`feeding_type` varchar(140),
+`bags` int(11) not null default 0,
+`extra_kg` decimal(21,9) not null default 0,
+`total_kg` decimal(21,9) not null default 0,
+`reported_by` varchar(140),
+`remarks` text,
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-14 15:38:48,186 WARNING database DDL Query made to DB:
+create table `tabVaccination and Medication BRBL` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`batch_id` varchar(140) unique,
+`pen` varchar(140),
+`location` varchar(140),
+`class` varchar(140),
+`date` varchar(140),
+`notes` text,
+`reported_by` varchar(140),
+`schedule_month` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-14 15:56:35,141 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2025-11-15 09:26:19,176 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking  BRBL` MODIFY `reported_by` varchar(140) default 'batch_id.assigned_pen_attendant'
+2025-11-15 09:30:43,386 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking  BRBL` MODIFY `reported_by` varchar(140)
+2025-11-15 09:32:46,552 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking  BRBL` ADD COLUMN `numbers_of_mortality` int(11) not null default 0
+2025-11-15 09:32:46,557 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking  BRBL` MODIFY `reported_by` varchar(140)
+2025-11-15 09:35:15,082 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking  BRBL` MODIFY `reported_by` varchar(140)
+2025-11-15 09:45:22,665 WARNING database DDL Query made to DB:
+RENAME TABLE `tabPopulation Tracking  BRBL` TO `tabPopulation Tracking BRBL`
+2025-11-15 10:26:29,832 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2025-11-15 14:13:21,840 WARNING database DDL Query made to DB:
+create table `tabSETTINGS` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-15 14:20:43,155 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `entry_id` varchar(140), ADD COLUMN `egg_recevied` int(11) not null default 0, ADD COLUMN `reject_after_traying` int(11) not null default 0, ADD COLUMN `reject_percentage` int(11) not null default 0, ADD COLUMN `settable_eggs_set` varchar(140)
+2025-11-15 14:21:00,483 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-15 14:21:29,454 WARNING database DDL Query made to DB:
+create table `tabCANDLING` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-15 14:31:17,984 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `entry_id` varchar(140), ADD COLUMN `location` varchar(140), ADD COLUMN `pen` varchar(140), ADD COLUMN `numbers_of_fertile_eggs` int(11) not null default 0, ADD COLUMN `fertility_percentage` int(11) not null default 0, ADD COLUMN `infertile_eggs` int(11) not null default 0, ADD COLUMN `numbers_of_bangers` int(11) not null default 0, ADD COLUMN `infertility_percentage` int(11) not null default 0
+2025-11-15 14:39:16,228 WARNING database DDL Query made to DB:
+create table `tabHATCH` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-15 14:49:38,293 WARNING database DDL Query made to DB:
+ALTER TABLE `tabHATCH` ADD COLUMN `entry_id` varchar(140), ADD COLUMN `location` varchar(140), ADD COLUMN `pen` varchar(140), ADD COLUMN `date` date, ADD COLUMN `numbers_of_good_chicks_hatch` int(11) not null default 0, ADD COLUMN `numbers_of_reject_chicks_hatch` int(11) not null default 0, ADD COLUMN `hatchability_on_set` int(11) not null default 0, ADD COLUMN `hatchability_on_transfer` int(11) not null default 0
+2025-11-17 09:22:46,326 WARNING database DDL Query made to DB:
+ALTER TABLE `tabHATCH` ADD COLUMN `numbers_of_egg_set` int(11) not null default 0, ADD COLUMN `numbers_of_eggs_transfer` int(11) not null default 0, ADD COLUMN `dead_in_shell` int(11) not null default 0, ADD COLUMN `cull_chicks` int(11) not null default 0, ADD COLUMN `dead_chicks` int(11) not null default 0, ADD COLUMN `bad_eggs` int(11) not null default 0
+2025-11-17 09:24:37,009 WARNING database DDL Query made to DB:
+create table `tabDAILY EGG RECEIVED` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-17 09:31:30,323 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` ADD COLUMN `entry_id` varchar(140), ADD COLUMN `location` varchar(140), ADD COLUMN `pen` varchar(140), ADD COLUMN `date` date, ADD COLUMN `numbers_of_egg_set` int(11) not null default 0, ADD COLUMN `numbers_of_good_chicks_hatch` int(11) not null default 0, ADD COLUMN `numbers_of_reject_chicks_hatch` int(11) not null default 0, ADD COLUMN `hatchability_on_set` int(11) not null default 0, ADD COLUMN `hatchability_on_transfer` int(11) not null default 0, ADD COLUMN `numbers_of_eggs_transfer` int(11) not null default 0, ADD COLUMN `dead_in_shell` int(11) not null default 0, ADD COLUMN `cull_chicks` int(11) not null default 0, ADD COLUMN `dead_chicks` int(11) not null default 0, ADD COLUMN `bad_eggs` int(11) not null default 0
+2025-11-17 09:37:07,224 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` ADD COLUMN `eggs_received` int(11) not null default 0, ADD COLUMN `cracks` int(11) not null default 0, ADD COLUMN `double_yolk` int(11) not null default 0, ADD COLUMN `shapeless` int(11) not null default 0, ADD COLUMN `broken` int(11) not null default 0
+2025-11-17 09:39:57,516 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` MODIFY `settable_eggs_set` int(11) not null default 0
+2025-11-17 09:47:32,599 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `eggs_set` int(11) not null default 0
+2025-11-17 10:42:31,079 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `bangers_percentage` int(11) not null default 0
+2025-11-17 10:43:13,528 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `banger_percentage` int(11) not null default 0
+2025-11-17 10:49:26,479 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-17 10:54:03,739 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `location` varchar(140), ADD COLUMN `pen` varchar(140)
+2025-11-17 11:02:06,433 WARNING database DDL Query made to DB:
+ALTER TABLE `tabHATCH` ADD COLUMN `total_chick_hatched` int(11) not null default 0
+2025-11-17 11:05:46,505 WARNING database DDL Query made to DB:
+ALTER TABLE `tabHATCH` ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-17 11:15:08,312 WARNING database DDL Query made to DB:
+ALTER TABLE `tabHATCH` ADD COLUMN `reported_by` varchar(140)
+2025-11-17 11:16:19,185 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `reported_by` varchar(140)
+2025-11-17 11:16:54,247 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `reported_by` varchar(140)
+2025-11-17 11:18:14,346 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` ADD COLUMN `reported_by` varchar(140)
+2025-11-17 11:59:07,882 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Purchase Request` ADD COLUMN `workflow_state` varchar(140)
+2025-11-17 12:28:45,111 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Purchase Request` ADD UNIQUE INDEX IF NOT EXISTS request_id (`request_id`)
+2025-11-17 12:34:03,545 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Purchase Request` ADD COLUMN `amended_from` varchar(140)
+2025-11-17 12:34:03,554 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Purchase Request` ADD INDEX `amended_from_index`(`amended_from`)
+2025-11-17 13:39:37,907 WARNING database DDL Query made to DB:
+ALTER TABLE `tabMaterial Purchase Request` ADD COLUMN `status` varchar(140)
+2025-11-19 09:46:50,019 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2025-11-19 09:48:39,644 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2025-11-21 09:16:55,298 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD COLUMN `opening_population` int(11) not null default 0
+2025-11-21 09:39:10,627 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking` ADD COLUMN `reason_male` varchar(140), ADD COLUMN `reason_female` varchar(140)
+2025-11-22 12:58:20,872 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` ADD COLUMN `opening_population` int(11) not null default 0
+2025-11-22 12:58:20,880 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2025-11-22 18:24:04,878 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding BRBL` MODIFY `reported_by` varchar(140), MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0
+2025-11-25 08:48:11,008 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry Detail` ADD COLUMN `custom_batch_no` varchar(140)
+2025-11-25 08:48:11,019 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry Detail` MODIFY `basic_rate` decimal(21,9) not null default 0, MODIFY `valuation_rate` decimal(21,9) not null default 0, MODIFY `additional_cost` decimal(21,9) not null default 0, MODIFY `qty` decimal(21,9) not null default 0, MODIFY `basic_amount` decimal(21,9) not null default 0, MODIFY `transferred_qty` decimal(21,9) not null default 0, MODIFY `conversion_factor` decimal(21,9) not null default 0, MODIFY `transfer_qty` decimal(21,9) not null default 0, MODIFY `actual_qty` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0
+2025-11-25 08:48:11,198 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry Detail` ADD COLUMN `custom_pen` varchar(140)
+2025-11-25 08:48:11,206 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry Detail` MODIFY `basic_rate` decimal(21,9) not null default 0, MODIFY `transferred_qty` decimal(21,9) not null default 0, MODIFY `basic_amount` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `additional_cost` decimal(21,9) not null default 0, MODIFY `qty` decimal(21,9) not null default 0, MODIFY `valuation_rate` decimal(21,9) not null default 0, MODIFY `actual_qty` decimal(21,9) not null default 0, MODIFY `transfer_qty` decimal(21,9) not null default 0, MODIFY `conversion_factor` decimal(21,9) not null default 0
+2025-11-25 08:48:11,349 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry Detail` MODIFY `conversion_factor` decimal(21,9) not null default 0, MODIFY `transfer_qty` decimal(21,9) not null default 0, MODIFY `actual_qty` decimal(21,9) not null default 0, MODIFY `additional_cost` decimal(21,9) not null default 0, MODIFY `basic_rate` decimal(21,9) not null default 0, MODIFY `transferred_qty` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `valuation_rate` decimal(21,9) not null default 0, MODIFY `basic_amount` decimal(21,9) not null default 0, MODIFY `qty` decimal(21,9) not null default 0
+2025-11-25 08:53:47,147 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry Detail` MODIFY `transfer_qty` decimal(21,9) not null default 0, MODIFY `basic_amount` decimal(21,9) not null default 0, MODIFY `transferred_qty` decimal(21,9) not null default 0, MODIFY `valuation_rate` decimal(21,9) not null default 0, MODIFY `actual_qty` decimal(21,9) not null default 0, MODIFY `qty` decimal(21,9) not null default 0, MODIFY `basic_rate` decimal(21,9) not null default 0, MODIFY `amount` decimal(21,9) not null default 0, MODIFY `additional_cost` decimal(21,9) not null default 0, MODIFY `conversion_factor` decimal(21,9) not null default 0
+2025-11-25 09:06:10,260 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` ADD COLUMN `custom_batch_no` varchar(140)
+2025-11-25 09:06:10,270 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0
+2025-11-25 09:06:10,468 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` ADD COLUMN `custom_pen` varchar(140)
+2025-11-25 09:06:10,479 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0
+2025-11-25 09:06:10,633 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0
+2025-11-25 14:33:19,314 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0
+2025-11-26 07:57:14,975 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0
+2025-11-26 07:57:55,585 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0
+2025-11-26 07:57:55,694 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0
+2025-11-26 08:07:31,520 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0
+2025-11-26 08:08:27,441 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0
+2025-11-26 08:08:27,584 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0
+2025-11-26 08:08:27,690 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0
+2025-11-26 08:23:10,876 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0
+2025-11-26 08:24:08,939 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `total_outgoing_value` decimal(21,9) not null default 0
+2025-11-26 08:24:09,059 WARNING database DDL Query made to DB:
+ALTER TABLE `tabStock Entry` MODIFY `total_outgoing_value` decimal(21,9) not null default 0, MODIFY `value_difference` decimal(21,9) not null default 0, MODIFY `process_loss_percentage` decimal(21,9) not null default 0, MODIFY `process_loss_qty` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `per_transferred` decimal(21,9) not null default 0, MODIFY `total_additional_costs` decimal(21,9) not null default 0, MODIFY `total_incoming_value` decimal(21,9) not null default 0, MODIFY `fg_completed_qty` decimal(21,9) not null default 0
+2025-11-26 09:16:39,942 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` ADD COLUMN `batch_reference` varchar(140), ADD COLUMN `good_eggs_quantity` int(11) not null default 0
+2025-11-26 09:42:13,237 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` MODIFY `date` date
+2025-11-26 15:41:38,879 WARNING database DDL Query made to DB:
+create table `tabEgg Transfer Log` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-11-26 15:48:39,566 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` ADD COLUMN `date` date, ADD COLUMN `batch_id` varchar(140), ADD COLUMN `pen` varchar(140), ADD COLUMN `item` varchar(140), ADD COLUMN `quantity` int(11) not null default 0, ADD COLUMN `warehouse` varchar(140), ADD COLUMN `transfer_type` varchar(140)
+2025-11-27 08:10:40,686 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` ADD COLUMN `transfer_date` date, ADD COLUMN `location` varchar(140), ADD COLUMN `class` varchar(140), ADD COLUMN `egg_type` varchar(140), ADD COLUMN `transferred_by` varchar(140), ADD COLUMN `status` varchar(140)
+2025-11-27 08:10:40,695 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` ADD UNIQUE INDEX IF NOT EXISTS batch_id (`batch_id`)
+2025-11-27 08:38:05,499 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` ADD COLUMN `current_quantity` varchar(140)
+2025-11-27 08:54:55,714 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` MODIFY `date` date, ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-11-27 09:37:18,974 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `total_egg_available` int(11) not null default 0
+2025-11-27 13:15:37,893 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `setting_date` date, ADD COLUMN `eggs_set` int(11) not null default 0, ADD COLUMN `set_percentage` varchar(140)
+2025-11-27 13:23:31,773 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `candling_date` date, ADD COLUMN `hatching_date` date
+2025-11-27 13:40:56,466 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `setting_id` varchar(140), ADD COLUMN `setting_date` date
+2025-11-27 13:45:51,898 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCANDLING` ADD COLUMN `candling_date` date
+2025-11-28 10:13:31,908 WARNING database DDL Query made to DB:
+ALTER TABLE `tabHATCH` ADD COLUMN `setting_id` varchar(140), ADD COLUMN `hatching_date` date
+2025-12-01 07:56:36,156 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` ADD COLUMN `entry_id` varchar(140) unique
+2025-12-01 07:56:36,158 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` ADD UNIQUE INDEX IF NOT EXISTS entry_id (`entry_id`)
+2025-12-01 08:19:13,445 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2025-12-01 08:42:08,491 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Transfer Log` DROP INDEX `batch_id`
+2026-01-08 07:58:51,833 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` ADD COLUMN `transfer_to_slaughter` int(11) not null default 0
+2026-01-08 07:58:51,840 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-20 06:45:20,144 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-20 06:51:05,304 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-20 06:53:46,965 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-20 06:56:51,938 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-20 10:42:25,374 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-20 10:43:11,872 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-22 13:10:08,913 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking` ADD COLUMN `is_archived` int(1) not null default 0
+2026-01-23 14:41:04,464 WARNING database DDL Query made to DB:
+create table `tabPoultry Batch Timeline` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-01-23 14:55:00,111 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Batch Timeline` ADD COLUMN `stock_date` date, ADD COLUMN `stock_type` varchar(140), ADD COLUMN `location` varchar(140), ADD COLUMN `pen` varchar(140), ADD COLUMN `processing_start_date` date, ADD COLUMN `peak_processing_start` date, ADD COLUMN `peak_processing_end` date, ADD COLUMN `pen_cleaning_start` date, ADD COLUMN `pen_cleaning_end` date, ADD COLUMN `next_rearing_start` date, ADD COLUMN `egg_collection_start` date, ADD COLUMN `cull_start_date` date, ADD COLUMN `cull_end_date` date, ADD COLUMN `brooding_start_date` date
+2026-01-28 12:01:34,204 WARNING database DDL Query made to DB:
+create table `tabSlaughter Processing` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-01-28 13:22:23,310 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `date` date, ADD COLUMN `batch_id` varchar(140), ADD COLUMN `location` varchar(140), ADD COLUMN `status` varchar(140), ADD COLUMN `birds_sent` int(11) not null default 0, ADD COLUMN `birds_received` int(11) not null default 0, ADD COLUMN `difference` int(11) not null default 0, ADD COLUMN `birds_returned` int(11) not null default 0, ADD COLUMN `return_reason` varchar(140), ADD COLUMN `avg_weight` decimal(21,9) not null default 0, ADD COLUMN `birds_processed` int(11) not null default 0
+2026-01-28 13:23:40,366 WARNING database DDL Query made to DB:
+create table `tabSlaughter Transfer Log Table` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-01-28 13:39:02,488 WARNING database DDL Query made to DB:
+alter table `tabSlaughter Transfer Log Table` add column if not exists parent varchar(140)
+2026-01-28 13:39:02,499 WARNING database DDL Query made to DB:
+alter table `tabSlaughter Transfer Log Table` add column if not exists parenttype varchar(140)
+2026-01-28 13:39:02,509 WARNING database DDL Query made to DB:
+alter table `tabSlaughter Transfer Log Table` add column if not exists parentfield varchar(140)
+2026-01-28 13:39:02,593 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Transfer Log Table` ADD COLUMN `transfer_id` varchar(140), ADD COLUMN `date` date, ADD COLUMN `batch_id` varchar(140), ADD COLUMN `location` varchar(140), ADD COLUMN `birds_sent` int(11) not null default 0
+2026-01-28 13:44:49,292 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-28 14:06:41,985 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Transfer Log Table` ADD UNIQUE INDEX IF NOT EXISTS transfer_id (`transfer_id`)
+2026-01-29 10:03:07,735 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `processing_date` date, ADD COLUMN `slaughter_attendant` varchar(140), ADD COLUMN `birds_transferred` int(11) not null default 0, ADD COLUMN `actual_birds_received` int(11) not null default 0, ADD COLUMN `birds_rejected` int(11) not null default 0, ADD COLUMN `doa` int(11) not null default 0, ADD COLUMN `rejection_reason_1` int(11) not null default 0, ADD COLUMN `rejection_reason_2` int(11) not null default 0, ADD COLUMN `full_pcs` int(11) not null default 0, ADD COLUMN `full_kg` decimal(21,9) not null default 0, ADD COLUMN `full_bags` int(11) not null default 0
+2026-01-29 10:03:07,743 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `avg_weight` decimal(21,9) not null default 0
+2026-01-29 10:04:24,715 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `avg_weight` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-01-29 10:17:23,440 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `cut4_pcs` int(11) not null default 0, ADD COLUMN `cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `cut4_bags` int(11) not null default 0, ADD COLUMN `gizzard_pcs` int(11) not null default 0, ADD COLUMN `gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `gizzard_bags` int(11) not null default 0, ADD COLUMN `head_feet_pcs` int(11) not null default 0, ADD COLUMN `head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `head_feet_bags` int(11) not null default 0, ADD COLUMN `liver_pcs` int(11) not null default 0, ADD COLUMN `liver_kg` decimal(21,9) not null default 0, ADD COLUMN `liver_bags` int(11) not null default 0, ADD COLUMN `kidney_pcs` int(11) not null default 0, ADD COLUMN `kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `kidney_bags` int(11) not null default 0
+2026-01-29 10:17:23,448 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `avg_weight` decimal(21,9) not null default 0
+2026-01-29 10:18:50,924 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0
+2026-01-30 07:56:00,632 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-30 08:00:01,448 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` ADD COLUMN `is_archived` varchar(140)
+2026-01-30 08:00:01,463 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-30 14:13:53,871 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140), MODIFY `is_archived` int(1) not null default 0
+2026-01-30 14:29:31,362 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-30 14:30:19,041 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-01-30 15:00:19,379 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:01:43,130 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:03:34,073 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:04:18,870 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:04:56,238 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:05:49,786 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:07:07,582 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:07:57,222 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-01-30 15:18:04,479 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding BRBL` MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0
+2026-01-30 15:18:55,110 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding BRBL` MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0
+2026-01-30 15:20:36,380 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding BRBL` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0
+2026-01-30 15:21:23,646 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding BRBL` MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140), MODIFY `total_kg` decimal(21,9) not null default 0
+2026-01-30 15:26:41,199 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding BRBL` MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140), MODIFY `total_kg` decimal(21,9) not null default 0
+2026-02-02 09:23:55,991 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140), MODIFY `total_kg` decimal(21,9) not null default 0
+2026-02-02 09:25:19,809 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140)
+2026-02-02 09:25:49,117 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140)
+2026-02-02 09:36:31,104 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `reported_by` varchar(140), MODIFY `extra_kg` decimal(21,9) not null default 0
+2026-02-02 09:46:46,986 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2026-02-02 09:48:03,728 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2026-02-02 15:06:55,859 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2026-02-03 07:00:27,702 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2026-02-03 08:15:35,875 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2026-02-03 08:18:08,532 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Management` MODIFY `collected_by` varchar(140)
+2026-02-03 10:52:13,462 WARNING database DDL Query made to DB:
+create table `tabBlaster` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-03 11:07:59,173 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `avg_weight` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0
+2026-02-03 11:17:11,088 WARNING database DDL Query made to DB:
+create table `tabSKU Transfer Log` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-03 11:20:02,374 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` ADD COLUMN `transfer_date` date, ADD COLUMN `batch_id` varchar(140), ADD COLUMN `full_kg` decimal(21,9) not null default 0, ADD COLUMN `cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `liver_kg` decimal(21,9) not null default 0, ADD COLUMN `kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_kg` decimal(21,9) not null default 0, ADD COLUMN `remarks` text
+2026-02-03 12:08:00,352 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` ADD COLUMN `blaster_date` date, ADD COLUMN `remarks` text, ADD COLUMN `opening_full_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_opening_kg` decimal(21,9) not null default 0, ADD COLUMN `received_full_kg` decimal(21,9) not null default 0, ADD COLUMN `received_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `received_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `received_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `received_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `received_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_received_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_full_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_transferred_kg` decimal(21,9) not null default 0, ADD COLUMN `quantity_per_bag` decimal(21,9) not null default 0, ADD COLUMN `number_of_bags` int(11) not null default 0, ADD COLUMN `driver_name` varchar(140), ADD COLUMN `waybill_number` varchar(140), ADD COLUMN `closing_full_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_closing_kg` decimal(21,9) not null default 0
+2026-02-03 12:28:34,043 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `slaughter_id` varchar(140), ADD COLUMN `birds_transfer_from_slaughter` int(11) not null default 0, ADD COLUMN `other_reason_1` int(11) not null default 0, ADD COLUMN `other_reason_2` int(11) not null default 0, ADD COLUMN `bird_processed` int(11) not null default 0, ADD COLUMN `average_weight` decimal(21,9) not null default 0
+2026-02-03 12:29:35,142 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `average_weight` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS slaughter_id (`slaughter_id`)
+2026-02-03 12:37:32,948 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` ADD COLUMN `sku_id` varchar(140) unique

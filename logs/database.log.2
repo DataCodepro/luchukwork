@@ -1,0 +1,588 @@
+2026-02-03 12:37:32,955 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS sku_id (`sku_id`)
+2026-02-03 13:03:28,824 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `average_weight` decimal(21,9) not null default 0
+2026-02-03 18:13:09,741 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0
+2026-02-03 18:13:38,093 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0
+2026-02-03 18:17:10,398 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0
+2026-02-03 18:29:25,173 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` ADD COLUMN `blaster_id` varchar(140) unique
+2026-02-03 18:29:25,179 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS blaster_id (`blaster_id`)
+2026-02-03 18:33:10,829 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `transferred_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0
+2026-02-03 18:50:39,333 WARNING database DDL Query made to DB:
+create table `tabCold Room Office` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-03 19:06:35,765 WARNING database DDL Query made to DB:
+create table `tabTransfer to Office Log` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`sku_id` varchar(140) unique,
+`transfer_date` date,
+`batch_id` varchar(140),
+`full_kg` decimal(21,9) not null default 0,
+`cut4_kg` decimal(21,9) not null default 0,
+`gizzard_kg` decimal(21,9) not null default 0,
+`head_feet_kg` decimal(21,9) not null default 0,
+`liver_kg` decimal(21,9) not null default 0,
+`kidney_kg` decimal(21,9) not null default 0,
+`total_kg` decimal(21,9) not null default 0,
+`remarks` text,
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-03 19:08:01,454 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0
+2026-02-04 15:34:10,955 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0
+2026-02-04 15:36:32,326 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` ADD COLUMN `blaster_id` varchar(140) unique, ADD COLUMN `blaster_date` date, ADD COLUMN `opening_full_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `opening_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_opening_kg` decimal(21,9) not null default 0, ADD COLUMN `received_full_kg` decimal(21,9) not null default 0, ADD COLUMN `received_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `received_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `received_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `received_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `received_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_received_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_full_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_transferred_kg` decimal(21,9) not null default 0, ADD COLUMN `quantity_per_bag` decimal(21,9) not null default 0, ADD COLUMN `number_of_bags` int(11) not null default 0, ADD COLUMN `driver_name` varchar(140), ADD COLUMN `waybill_number` varchar(140), ADD COLUMN `closing_full_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_liver_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_closing_kg` decimal(21,9) not null default 0
+2026-02-04 15:36:32,327 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` ADD UNIQUE INDEX IF NOT EXISTS blaster_id (`blaster_id`)
+2026-02-04 15:43:15,774 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` ADD COLUMN `cold_room_id` varchar(140) unique, ADD COLUMN `date` date, ADD COLUMN `full_kg` decimal(21,9) not null default 0, ADD COLUMN `cut4_kg` decimal(21,9) not null default 0, ADD COLUMN `gizzard_kg` decimal(21,9) not null default 0, ADD COLUMN `head_feet_kg` decimal(21,9) not null default 0, ADD COLUMN `liver_kg` decimal(21,9) not null default 0, ADD COLUMN `kidney_kg` decimal(21,9) not null default 0, ADD COLUMN `total_sold_kg` decimal(21,9) not null default 0, ADD COLUMN `customer_name` varchar(140)
+2026-02-04 15:43:15,782 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS cold_room_id (`cold_room_id`)
+2026-02-04 15:47:36,801 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-02-05 10:08:19,909 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` ADD COLUMN `cold_room_date` date
+2026-02-05 10:08:19,915 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_liver_kg` decimal(21,9) not null default 0, MODIFY `received_liver_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_kidney_kg` decimal(21,9) not null default 0, MODIFY `opening_kidney_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `received_cut4_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0
+2026-02-05 13:57:45,645 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Batch Timeline` ADD COLUMN `batch_type` varchar(140), ADD COLUMN `batch_id` varchar(140), ADD COLUMN `stocking_date` date, ADD COLUMN `brooding_weeks` int(11) not null default 0, ADD COLUMN `production_weeks` int(11) not null default 0, ADD COLUMN `resting_days` int(11) not null default 0, ADD COLUMN `max_age_days` int(11) not null default 0, ADD COLUMN `processing_days` int(11) not null default 0, ADD COLUMN `brooding_end_date` date, ADD COLUMN `production_start_date` date, ADD COLUMN `production_end_date` date, ADD COLUMN `final_exit_date` date, ADD COLUMN `resting_start_date` date, ADD COLUMN `resting_end_date` date, ADD COLUMN `next_brooding_date` date, ADD COLUMN `reported_by` varchar(140)
+2026-02-05 14:12:02,080 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Batch Timeline` ADD COLUMN `max_age_weeks` int(11) not null default 0
+2026-02-05 14:35:25,370 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Batch Timeline` ADD COLUMN `prod_pen_rest_start_date` date, ADD COLUMN `prod_pen_rest_end_date` date
+2026-02-06 10:19:53,420 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` ADD COLUMN `received_by_cold_room` varchar(140)
+2026-02-06 10:19:53,427 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0
+2026-02-11 08:30:33,849 WARNING database DDL Query made to DB:
+create table `tabReceived From Poutry` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-11 08:35:39,544 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD COLUMN `slaughter_id` varchar(140), ADD COLUMN `processing_date` date, ADD COLUMN `batch_id` varchar(140), ADD COLUMN `slaughter_attendant` varchar(140), ADD COLUMN `birds_transferred` int(11) not null default 0, ADD COLUMN `actual_birds_received` int(11) not null default 0, ADD COLUMN `birds_rejected` int(11) not null default 0, ADD COLUMN `doa` int(11) not null default 0, ADD COLUMN `other_reason_1` int(11) not null default 0, ADD COLUMN `other_reason_2` int(11) not null default 0
+2026-02-11 08:36:41,381 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` MODIFY `slaughter_attendant` varchar(140), MODIFY `batch_id` varchar(140)
+2026-02-11 08:37:12,474 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` MODIFY `batch_id` varchar(140), MODIFY `slaughter_attendant` varchar(140)
+2026-02-11 08:39:51,860 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `average_weight` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0
+2026-02-11 08:41:55,986 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `average_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-02-11 09:15:28,998 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `average_weight` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0
+2026-02-11 09:17:20,795 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `kidney_kg` decimal(21,9) not null default 0, MODIFY `average_weight` decimal(21,9) not null default 0
+2026-02-11 10:23:57,697 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `heart_pcs` int(11) not null default 0, ADD COLUMN `heart_kg` decimal(21,9) not null default 0, ADD COLUMN `heart_bags` int(11) not null default 0
+2026-02-11 10:23:57,704 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `average_weight` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0
+2026-02-11 12:07:40,341 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `cumulative_avg_weight` decimal(21,9) not null default 0, ADD COLUMN `full_avg_weight` decimal(21,9) not null default 0, ADD COLUMN `cut4_avg_weight` decimal(21,9) not null default 0, ADD COLUMN `neck_pcs` int(11) not null default 0, ADD COLUMN `neck_kg` decimal(21,9) not null default 0, ADD COLUMN `neck_bags` int(11) not null default 0
+2026-02-11 12:07:40,350 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `heart_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0
+2026-02-11 12:11:18,784 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `heart_kg` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `cut4_avg_weight` decimal(21,9) not null default 0
+2026-02-11 12:13:52,125 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `cut4_avg_weight` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `heart_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0
+2026-02-11 12:23:19,854 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `heart_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `liver_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `cut4_avg_weight` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0
+2026-02-11 12:41:43,649 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `cut4_kg` decimal(21,9) not null default 0, MODIFY `cut4_avg_weight` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0
+2026-02-11 12:43:05,900 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-02-12 14:52:58,380 WARNING database DDL Query made to DB:
+create table `tabTest` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-12 15:44:47,287 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD COLUMN `attendant` varchar(140), ADD COLUMN `select_date` date, ADD COLUMN `transfer_id` varchar(140), ADD COLUMN `birds_sent` int(11) not null default 0, ADD COLUMN `birds_received` int(11) not null default 0, ADD COLUMN `birds_to_process` int(11) not null default 0, ADD COLUMN `birds_returned` int(11) not null default 0, ADD COLUMN `notes` text
+2026-02-13 14:18:04,015 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Transfer Log Table` ADD COLUMN `time` time(6)
+2026-02-13 15:47:20,949 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD COLUMN `balance_to_return` int(11) not null default 0, ADD COLUMN `discrepancy_detected` int(1) not null default 0, ADD COLUMN `notification_sent` int(1) not null default 0
+2026-02-13 15:54:43,873 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD COLUMN `id` varchar(140)
+2026-02-13 15:55:32,871 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD UNIQUE INDEX IF NOT EXISTS id (`id`)
+2026-02-14 09:00:32,017 WARNING database DDL Query made to DB:
+create table `tabPoultry Return Log` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-14 09:07:27,956 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Return Log` ADD COLUMN `return_log_id` varchar(140), ADD COLUMN `return_date` date, ADD COLUMN `received_from_poultry_id` varchar(140), ADD COLUMN `processing_date` date, ADD COLUMN `birds_to_return` int(11) not null default 0, ADD COLUMN `return_reason` text, ADD COLUMN `returned_by` varchar(140), ADD COLUMN `transfer_ids` text
+2026-02-14 13:55:44,589 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0
+2026-02-14 14:06:06,631 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `processing_id` varchar(140) unique
+2026-02-14 14:06:06,640 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS processing_id (`processing_id`)
+2026-02-14 14:11:16,260 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0
+2026-02-14 14:18:40,711 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` ADD COLUMN `gizzard_avg_weight` decimal(21,9) not null default 1.0, ADD COLUMN `head_and_feet_avg` decimal(21,9) not null default 1.0, ADD COLUMN `neck_avg` decimal(21,9) not null default 1.0
+2026-02-14 14:18:40,717 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0
+2026-02-14 14:24:53,527 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0
+2026-02-14 14:47:52,217 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_avg_weight` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `cumulative_avg_weight` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `date` date
+2026-02-14 14:56:39,683 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` ADD COLUMN `full_bags` decimal(21,9) not null default 0, ADD COLUMN `gizzard_bags` decimal(21,9) not null default 0, ADD COLUMN `head_and_feet_bags` decimal(21,9) not null default 0, ADD COLUMN `neck_kg` decimal(21,9) not null default 0, ADD COLUMN `neck_bags` decimal(21,9) not null default 0
+2026-02-14 14:56:39,689 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0
+2026-02-14 15:43:17,526 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` ADD COLUMN `received_neck_kg` decimal(21,9) not null default 0, ADD COLUMN `transferred_neck_kg` decimal(21,9) not null default 0
+2026-02-14 15:43:17,532 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0
+2026-02-14 15:45:15,069 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_liver_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_kidney_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0
+2026-02-14 15:46:25,150 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0
+2026-02-14 15:47:44,388 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0
+2026-02-14 15:48:24,162 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0
+2026-02-14 15:49:07,045 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0
+2026-02-14 15:50:48,191 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_liver_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_kidney_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0
+2026-02-14 15:54:06,723 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` ADD COLUMN `closing_neck_kg` decimal(21,9) not null default 0
+2026-02-14 15:54:06,729 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0
+2026-02-14 16:03:19,518 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0
+2026-02-15 10:56:15,712 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` ADD COLUMN `loaded_sku_transfers` longtext
+2026-02-15 10:56:15,718 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0
+2026-02-15 11:37:53,475 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` ADD COLUMN `opening_neck_kg` decimal(21,9) not null default 0, ADD COLUMN `received_neck_kg` decimal(21,9) not null default 0, ADD COLUMN `neck_kg` decimal(21,9) not null default 0, ADD COLUMN `closing_neck_kg` decimal(21,9) not null default 0
+2026-02-15 11:37:53,482 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0
+2026-02-15 11:39:27,835 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_neck_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0
+2026-02-15 11:41:15,366 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `opening_neck_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0
+2026-02-15 12:01:50,102 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` ADD COLUMN `neck_kg` decimal(21,9) not null default 0
+2026-02-15 12:01:50,110 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-02-17 11:33:03,615 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2026-02-17 11:33:03,616 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2026-02-17 11:33:03,617 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parentfield varchar(140)
+2026-02-17 11:33:03,696 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` ADD COLUMN `female_breeders` varchar(140), ADD COLUMN `male_breeders` varchar(140), ADD COLUMN `pre_breeders` varchar(140), ADD COLUMN `brolier_finisher` varchar(140)
+2026-02-17 11:33:03,704 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Formula Ingredient` MODIFY `grower_feed` decimal(21,9) not null default 0
+2026-02-17 13:36:07,609 WARNING database DDL Query made to DB:
+create table `tabFeed Material Control` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-17 13:41:56,763 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Material Control` ADD COLUMN `profile_n` varchar(140), ADD COLUMN `feed_type` varchar(140), ADD COLUMN `planned_bags` int(11) not null default 0, ADD COLUMN `bag_weight` decimal(21,9) not null default 25.0, ADD COLUMN `required_qty` decimal(21,9) not null default 0, ADD COLUMN `raw_material` varchar(140), ADD COLUMN `supplied_qty` decimal(21,9) not null default 0, ADD COLUMN `supply_date` date, ADD COLUMN `supply_ref` varchar(140), ADD COLUMN `remaining_qty` decimal(21,9) not null default 0
+2026-02-17 13:42:18,312 WARNING database DDL Query made to DB:
+create table `tabFeed Material Line` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-02-17 13:42:30,771 WARNING database DDL Query made to DB:
+alter table `tabFeed Material Line` add column if not exists parent varchar(140)
+2026-02-17 13:42:30,772 WARNING database DDL Query made to DB:
+alter table `tabFeed Material Line` add column if not exists parenttype varchar(140)
+2026-02-17 13:42:30,772 WARNING database DDL Query made to DB:
+alter table `tabFeed Material Line` add column if not exists parentfield varchar(140)
+2026-02-17 13:42:30,829 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Material Line` ADD COLUMN `raw_material` varchar(140), ADD COLUMN `required_qty` decimal(21,9) not null default 0, ADD COLUMN `supplied_qty` decimal(21,9) not null default 0, ADD COLUMN `remaining_qty` decimal(21,9) not null default 0
+2026-02-17 13:43:43,500 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Material Control` MODIFY `supplied_qty` decimal(21,9) not null default 0, MODIFY `remaining_qty` decimal(21,9) not null default 0, MODIFY `required_qty` decimal(21,9) not null default 0
+2026-02-17 13:52:27,257 WARNING database DDL Query made to DB:
+alter table `tabFeed Material Line` add column if not exists parent varchar(140)
+2026-02-17 13:52:27,258 WARNING database DDL Query made to DB:
+alter table `tabFeed Material Line` add column if not exists parenttype varchar(140)
+2026-02-17 13:52:27,258 WARNING database DDL Query made to DB:
+alter table `tabFeed Material Line` add column if not exists parentfield varchar(140)
+2026-02-17 13:52:27,312 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Material Line` MODIFY `required_qty` decimal(21,9) not null default 0, MODIFY `remaining_qty` decimal(21,9) not null default 0, MODIFY `supplied_qty` decimal(21,9) not null default 0
+2026-02-18 11:25:05,986 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `gizzard_kg` int(11) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `date` date
+2026-02-18 11:44:11,875 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `date` date, MODIFY `neck_kg` decimal(21,9) not null default 0
+2026-02-18 11:46:57,753 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-02-20 15:46:53,281 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-02-23 08:28:04,257 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `remaining_quantity` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0
+2026-02-23 08:33:49,254 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `remaining_quantity` decimal(21,9) not null default 0
+2026-02-24 08:35:29,586 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBatch Creation and Tracking Brooding` MODIFY `class` varchar(140)
+2026-02-25 10:36:01,989 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` ADD COLUMN `month` varchar(140), ADD COLUMN `feed_type` varchar(140)
+2026-02-25 10:36:02,010 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `remaining_quantity` decimal(21,9) not null default 0
+2026-03-02 06:53:21,279 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeeding` MODIFY `reported_by` varchar(140), MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `extra_kg` decimal(21,9) not null default 0
+2026-03-02 10:34:08,806 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-03-02 10:37:27,347 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-03-02 10:42:24,260 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-03-02 10:43:57,565 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-03-03 08:33:57,457 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-03-03 12:01:01,450 WARNING database DDL Query made to DB:
+create table `tabSales Records` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-03-03 12:10:23,619 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` ADD COLUMN `record_date` date, ADD COLUMN `sales_rep` varchar(140), ADD COLUMN `payment_method` varchar(140), ADD COLUMN `customer_name` varchar(140), ADD COLUMN `item` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `unit_price` decimal(21,9) not null default 0, ADD COLUMN `total_amount` decimal(21,9) not null default 0
+2026-03-03 12:25:23,618 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` ADD COLUMN `entries_data` text
+2026-03-03 12:25:23,625 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2026-03-03 12:26:15,783 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0
+2026-03-03 12:27:59,572 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2026-03-03 12:36:32,914 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0
+2026-03-03 12:46:10,148 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2026-03-03 12:46:40,304 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` ADD COLUMN `record_id` varchar(140)
+2026-03-03 12:46:40,311 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0
+2026-03-03 12:46:54,991 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSales Records` MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `total_amount` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS record_id (`record_id`)
+2026-03-05 09:16:40,191 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD COLUMN `selected_transfer_ids` text
+2026-03-05 09:21:34,544 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` ADD COLUMN `full_pcs` int(11) not null default 0, ADD COLUMN `gizzard_pcs` int(11) not null default 0, ADD COLUMN `head_feet_pcs` int(11) not null default 0, ADD COLUMN `neck_pcs` int(11) not null default 0
+2026-03-05 09:21:34,551 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-03-05 09:24:51,961 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `date` date, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_pcs` varchar(140), MODIFY `neck_kg` decimal(21,9) not null default 0
+2026-03-05 09:34:40,775 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` ADD COLUMN `full_bags` int(11) not null default 0, ADD COLUMN `gizzard_bags` int(11) not null default 0, ADD COLUMN `head_feet_bags` int(11) not null default 0, ADD COLUMN `neck_bags` int(11) not null default 0, ADD COLUMN `total_bags` int(11) not null default 0
+2026-03-05 09:34:40,781 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0
+2026-03-05 09:44:06,408 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` ADD COLUMN `full_bags` int(11) not null default 0, ADD COLUMN `neck_bags` int(11) not null default 0, ADD COLUMN `gizzard_bags` int(11) not null default 0, ADD COLUMN `head_feet_bags` int(11) not null default 0, ADD COLUMN `total_bags` int(11) not null default 0
+2026-03-05 09:44:06,417 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0
+2026-03-05 09:55:43,666 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `quantity_per_bag` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0
+2026-03-05 10:24:56,631 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` ADD COLUMN `opening_full_bags` int(11) not null default 0, ADD COLUMN `opening_gizzard_bags` int(11) not null default 0, ADD COLUMN `opening_head_feet_bags` int(11) not null default 0, ADD COLUMN `opening_neck_bags` int(11) not null default 0, ADD COLUMN `total_opening_bags` int(11) not null default 0, ADD COLUMN `received_full_bags` int(11) not null default 0, ADD COLUMN `received_gizzard_bags` int(11) not null default 0, ADD COLUMN `received_head_feet_bags` int(11) not null default 0, ADD COLUMN `received_neck_bags` int(11) not null default 0, ADD COLUMN `total_received_bags` int(11) not null default 0, ADD COLUMN `full_bags` int(11) not null default 0, ADD COLUMN `gizzards_bags` int(11) not null default 0, ADD COLUMN `head_feet_bags` int(11) not null default 0, ADD COLUMN `neck_bags` int(11) not null default 0, ADD COLUMN `total_sold_bags` int(11) not null default 0, ADD COLUMN `closing_full_bags` decimal(21,9) not null default 0, ADD COLUMN `closing_gizzard_bags` decimal(21,9) not null default 0, ADD COLUMN `closing_head_feet_bags` decimal(21,9) not null default 0, ADD COLUMN `closing_neck_bags` decimal(21,9) not null default 0, ADD COLUMN `total_closing_stock_bags` int(11) not null default 0, ADD COLUMN `total_closing_stock_kg` decimal(21,9) not null default 0
+2026-03-05 10:24:56,637 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_neck_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0
+2026-03-05 14:22:51,998 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0
+2026-03-06 13:41:17,338 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_pcs` int(11) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `date` date
+2026-03-07 13:02:20,707 WARNING database DDL Query made to DB:
+ALTER TABLE `tabReceived From Poutry` ADD COLUMN `reason` text
+2026-03-08 14:30:59,388 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Batch Timeline` ADD COLUMN `ps_batch_no` varchar(140), ADD COLUMN `ps_placement_date` date, ADD COLUMN `ps_cycle_days` int(11) not null default 0, ADD COLUMN `ps_brooding_days` int(11) not null default 0, ADD COLUMN `ps_brooding_end_date` date, ADD COLUMN `ps_move_to_production` date, ADD COLUMN `ps_flock_due_date` date, ADD COLUMN `ps_brooding_pen_free` date, ADD COLUMN `ps_production_pen_free` date, ADD COLUMN `ps_next_batch_start` date, ADD COLUMN `br_batch_no` varchar(140), ADD COLUMN `br_batch_description` varchar(140), ADD COLUMN `br_placement_date` date, ADD COLUMN `br_brooding_end_date` date, ADD COLUMN `br_move_to_production` date, ADD COLUMN `br_early_processing_date` date, ADD COLUMN `br_flock_due_date` date, ADD COLUMN `br_brooding_pen_free` date, ADD COLUMN `br_target_process_date` date
+2026-03-08 15:15:18,605 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPoultry Batch Timeline` ADD COLUMN `ps_pen` varchar(140), ADD COLUMN `ps_location` varchar(140), ADD COLUMN `br_pen` varchar(140), ADD COLUMN `br_location` varchar(140)
+2026-03-11 11:07:55,831 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` ADD COLUMN `empty_shell` int(11) not null default 0
+2026-03-11 11:07:55,839 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` MODIFY `date` date
+2026-03-11 11:48:24,365 WARNING database DDL Query made to DB:
+create table `tabEgg Returned To Poutry` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-03-11 11:57:06,864 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Returned To Poutry` ADD COLUMN `id` varchar(140), ADD COLUMN `date` date, ADD COLUMN `pen` varchar(140), ADD COLUMN `cracks` int(11) not null default 0, ADD COLUMN `double_yolk` int(11) not null default 0, ADD COLUMN `shapeless` int(11) not null default 0, ADD COLUMN `empty_shell` int(11) not null default 0
+2026-03-11 15:38:29,171 WARNING database DDL Query made to DB:
+ALTER TABLE `tabEgg Returned To Poutry` ADD UNIQUE INDEX IF NOT EXISTS id (`id`)
+2026-03-11 15:48:14,775 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `date` date, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-03-11 15:50:32,555 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0
+2026-03-11 15:57:14,400 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_bags` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_bags` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_bags` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_bags` decimal(21,9) not null default 0, MODIFY `opening_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_closing_stock_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0
+2026-03-12 09:31:37,270 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parent varchar(140)
+2026-03-12 09:31:37,270 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parenttype varchar(140)
+2026-03-12 09:31:37,271 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parentfield varchar(140)
+2026-03-12 09:31:37,343 WARNING database DDL Query made to DB:
+ALTER TABLE `tabdrug table` ADD COLUMN `date` date
+2026-03-12 09:39:45,770 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parent varchar(140)
+2026-03-12 09:39:45,771 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parenttype varchar(140)
+2026-03-12 09:39:45,771 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parentfield varchar(140)
+2026-03-12 09:39:45,844 WARNING database DDL Query made to DB:
+ALTER TABLE `tabdrug table` MODIFY `age_in_weeks` decimal(21,9) not null default 0
+2026-03-12 15:50:36,392 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` ADD COLUMN `id` varchar(140) unique
+2026-03-12 15:50:36,393 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` ADD UNIQUE INDEX IF NOT EXISTS id (`id`)
+2026-03-12 16:02:15,576 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` ADD COLUMN `record_id` varchar(140) unique
+2026-03-12 16:02:15,577 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` ADD UNIQUE INDEX IF NOT EXISTS record_id (`record_id`)
+2026-03-12 16:13:11,044 WARNING database DDL Query made to DB:
+ALTER TABLE `tabVaccination and Medication` DROP INDEX `batch_id`
+2026-03-12 16:22:59,356 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parent varchar(140)
+2026-03-12 16:22:59,357 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parenttype varchar(140)
+2026-03-12 16:22:59,357 WARNING database DDL Query made to DB:
+alter table `tabdrug table` add column if not exists parentfield varchar(140)
+2026-03-12 16:22:59,430 WARNING database DDL Query made to DB:
+ALTER TABLE `tabdrug table` MODIFY `age_in_weeks` decimal(21,9) not null default 0
+2026-03-16 08:58:58,816 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0
+2026-03-16 08:59:04,729 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSKU Transfer Log` MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0
+2026-03-16 08:59:36,982 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `date` date
+2026-03-16 09:00:57,448 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSlaughter Processing` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `date` date
+2026-03-16 09:01:46,180 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0
+2026-03-16 09:01:58,613 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0
+2026-03-16 09:02:06,709 WARNING database DDL Query made to DB:
+ALTER TABLE `tabBlaster` MODIFY `total_closing_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `transferred_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `opening_cut4_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_transferred_kg` decimal(21,9) not null default 0, MODIFY `transferred_full_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `transferred_neck_kg` decimal(21,9) not null default 0, MODIFY `transferred_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0
+2026-03-16 09:02:37,686 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_bags` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_full_bags` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_bags` decimal(21,9) not null default 0, MODIFY `closing_head_feet_bags` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_stock_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `opening_neck_kg` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0
+2026-03-16 09:02:55,375 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0
+2026-03-16 09:03:05,215 WARNING database DDL Query made to DB:
+ALTER TABLE `tabTransfer to Office Log` MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0
+2026-03-16 13:57:34,268 WARNING database DDL Query made to DB:
+create table `tabInventory` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2026-03-16 13:59:59,899 WARNING database DDL Query made to DB:
+ALTER TABLE `tabInventory` ADD COLUMN `item_code` varchar(140), ADD COLUMN `item_name` varchar(140), ADD COLUMN `quantity` decimal(21,9) not null default 0, ADD COLUMN `unit_price` decimal(21,9) not null default 0, ADD COLUMN `total_value` decimal(21,9) not null default 0, ADD COLUMN `entry_date` date, ADD COLUMN `supplier` varchar(140)
+2026-03-16 14:03:25,156 WARNING database DDL Query made to DB:
+ALTER TABLE `tabInventory` MODIFY `total_value` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0
+2026-03-16 14:17:10,727 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parent varchar(140)
+2026-03-16 14:17:10,728 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parenttype varchar(140)
+2026-03-16 14:17:10,728 WARNING database DDL Query made to DB:
+alter table `tabRequest Table` add column if not exists parentfield varchar(140)
+2026-03-16 14:17:10,790 WARNING database DDL Query made to DB:
+ALTER TABLE `tabRequest Table` MODIFY `avaliablequantity` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2026-03-17 08:19:41,470 WARNING database DDL Query made to DB:
+ALTER TABLE `tabCold Room Office` MODIFY `received_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_full_bags` decimal(21,9) not null default 0, MODIFY `total_received_kg` decimal(21,9) not null default 0, MODIFY `received_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_kg` decimal(21,9) not null default 0, MODIFY `closing_full_kg` decimal(21,9) not null default 0, MODIFY `total_opening_kg` decimal(21,9) not null default 0, MODIFY `opening_neck_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_bags` decimal(21,9) not null default 0, MODIFY `gizzard_kg` decimal(21,9) not null default 0, MODIFY `full_kg` decimal(21,9) not null default 0, MODIFY `opening_full_kg` decimal(21,9) not null default 0, MODIFY `closing_head_feet_bags` decimal(21,9) not null default 0, MODIFY `closing_gizzard_bags` decimal(21,9) not null default 0, MODIFY `received_neck_kg` decimal(21,9) not null default 0, MODIFY `received_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_gizzard_kg` decimal(21,9) not null default 0, MODIFY `closing_neck_kg` decimal(21,9) not null default 0, MODIFY `neck_kg` decimal(21,9) not null default 0, MODIFY `head_feet_kg` decimal(21,9) not null default 0, MODIFY `total_sold_kg` decimal(21,9) not null default 0, MODIFY `opening_gizzard_kg` decimal(21,9) not null default 0, MODIFY `total_closing_stock_kg` decimal(21,9) not null default 0, MODIFY `opening_head_feet_kg` decimal(21,9) not null default 0
+2026-03-18 10:16:58,126 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `remaining_quantity` decimal(21,9) not null default 0
+2026-03-18 10:29:52,158 WARNING database DDL Query made to DB:
+ALTER TABLE `tabProduction Output` MODIFY `planned_quantity` decimal(21,9) not null default 0, MODIFY `actual_output` decimal(21,9) not null default 0, MODIFY `remaining_quantity` decimal(21,9) not null default 0
+2026-03-18 10:41:22,424 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2026-03-18 10:41:22,425 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2026-03-18 10:41:22,425 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2026-03-18 10:41:22,501 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` ADD COLUMN `quantity_bags` int(11) not null default 0, ADD COLUMN `quantity_kg` varchar(140)
+2026-03-20 11:38:46,363 WARNING database DDL Query made to DB:
+ALTER TABLE `tabInventory` ADD COLUMN `inventory_id` varchar(140)
+2026-03-20 11:38:46,371 WARNING database DDL Query made to DB:
+ALTER TABLE `tabInventory` MODIFY `total_value` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2026-03-20 11:39:06,725 WARNING database DDL Query made to DB:
+ALTER TABLE `tabInventory` MODIFY `total_value` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0, ADD UNIQUE INDEX IF NOT EXISTS inventory_id (`inventory_id`)
+2026-03-20 11:54:57,415 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2026-03-20 11:54:57,416 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2026-03-20 11:54:57,416 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2026-03-20 11:54:57,483 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` ADD COLUMN `avaliable_quantity` decimal(21,9) not null default 0, ADD COLUMN `balance` decimal(21,9) not null default 0
+2026-03-20 11:57:51,152 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2026-03-20 11:57:51,153 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2026-03-20 11:57:51,153 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2026-03-20 11:57:51,246 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` ADD COLUMN `balance_bags` decimal(21,9) not null default 0, ADD COLUMN `balance_kg` decimal(21,9) not null default 0, ADD COLUMN `balance_bags_and_kg` decimal(21,9) not null default 0
+2026-03-20 11:57:51,254 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` MODIFY `avaliable_quantity` decimal(21,9) not null default 0
+2026-03-20 12:30:39,300 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parent varchar(140)
+2026-03-20 12:30:39,302 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parenttype varchar(140)
+2026-03-20 12:30:39,304 WARNING database DDL Query made to DB:
+alter table `tabFeed Allocation Table` add column if not exists parentfield varchar(140)
+2026-03-20 12:30:39,391 WARNING database DDL Query made to DB:
+ALTER TABLE `tabFeed Allocation Table` MODIFY `avaliable_quantity` decimal(21,9) not null default 0, MODIFY `balance_bags_and_kg` decimal(21,9) not null default 0
+2026-03-23 16:41:08,539 WARNING database DDL Query made to DB:
+ALTER TABLE `tabPopulation Tracking BRBL` MODIFY `reported_by` varchar(140)
+2026-03-25 10:15:31,896 WARNING database DDL Query made to DB:
+ALTER TABLE `tabSETTINGS` ADD COLUMN `cracks` int(11) not null default 0, ADD COLUMN `double_yolk` int(11) not null default 0, ADD COLUMN `shapeless` int(11) not null default 0, ADD COLUMN `empty_shell` int(11) not null default 0
+2026-03-28 10:49:56,539 WARNING database DDL Query made to DB:
+ALTER TABLE `tabDAILY EGG RECEIVED` MODIFY `date` date
+2026-03-30 11:58:33,919 WARNING database DDL Query made to DB:
+ALTER TABLE `tabInventory` MODIFY `total_value` decimal(21,9) not null default 0, MODIFY `unit_price` decimal(21,9) not null default 0, MODIFY `quantity` decimal(21,9) not null default 0
+2026-04-03 09:27:27,417 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)
+2026-04-03 09:27:27,418 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parenttype varchar(140)
+2026-04-03 09:31:22,427 WARNING database DDL Query made to DB:
+alter table `tabFeed Formula Ingredient` add column if not exists parent varchar(140)

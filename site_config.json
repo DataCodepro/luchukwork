@@ -1,0 +1,10 @@
+{
+ "db_name": "_70dec0730835ba95",
+ "db_password": "vflqwlgoQ8gGf6eu",
+ "db_type": "mariadb",
+ "encryption_key": "e5tcULFvCvohY5IkMsvmX3F-iwtk1HqdC-u-xC-r0vo=",
+ "maintenance_mode": 0,
+ "user_type_doctype_limit": {
+  "employee_self_service": 40
+ }
+}

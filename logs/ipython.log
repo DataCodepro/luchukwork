@@ -1,0 +1,6 @@
+2026-02-15 13:41:13,927 INFO ipython === bench console session ===
+2026-02-15 13:41:13,927 INFO ipython import PyPDF2
+2026-02-15 13:41:13,927 INFO ipython import PyPDF2
+import docx
+print("All packages installed successfully!")
+2026-02-15 13:41:13,927 INFO ipython === session end ===
